@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin - Zeiterfassung</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>Admin</h1>
+
+    <section class="card">
+      <h2>Admin PIN</h2>
+      <input id="adminPin" type="password" inputmode="numeric" placeholder="9999" />
+      <button id="btnAdminAuth">Freischalten</button>
+      <p id="adminErr" class="err"></p>
+    </section>
+
+    <section id="adminArea" class="card hidden">
+      <h2>Mitarbeiter anlegen</h2>
+      <label>Name</label>
+      <input id="uName" placeholder="z.B. Mehmet" />
+      <label>PIN</label>
+      <input id="uPin" placeholder="z.B. 1234" inputmode="numeric" />
+      <button id="btnCreateUser">User erstellen</button>
+
+      <hr />
+
+      <h2>Baustelle anlegen</h2>
+      <label>Name</label>
+      <input id="sName" placeholder="z.B. Hof Familie Müller" />
+      <label>Ort</label>
+      <input id="sLoc" placeholder="z.B. Berlin-Spandau" />
+      <button id="btnCreateSite">Baustelle erstellen</button>
+
+      <hr />
+
+      <h2>Export CSV</h2>
+      <div class="row">
+        <div class="col">
+          <label>Von (optional)</label>
+          <input id="from" placeholder="2025-12-01" />
+        </div>
+        <div class="col">
+          <label>Bis (optional)</label>
+          <input id="to" placeholder="2025-12-31" />
+        </div>
+      </div>
+      <button id="btnExport">CSV herunterladen</button>
+      <p class="muted">Tipp: CSV in Excel öffnen.</p>
+
+      <div class="footer">
+        <a href="/">Zur App</a>
+      </div>
+    </section>
+  </div>
+
+  <script src="/static/admin.js"></script>
+</body>
+</html>

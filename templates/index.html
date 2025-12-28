@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Zeiterfassung - Pflasterbau</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>Zeiterfassung</h1>
+
+    <section id="loginBox" class="card">
+      <h2>Login</h2>
+      <label>Name</label>
+      <input id="name" placeholder="z.B. Ali" />
+      <label>PIN</label>
+      <input id="pin" type="password" inputmode="numeric" placeholder="****" />
+      <button id="btnLogin">Einloggen</button>
+      <p id="loginErr" class="err"></p>
+    </section>
+
+    <section id="appBox" class="card hidden">
+      <div class="row space">
+        <div>
+          <div class="muted">Angemeldet als</div>
+          <div id="me" class="big"></div>
+        </div>
+        <button id="btnLogout" class="ghost">Logout</button>
+      </div>
+
+      <h2>Baustelle</h2>
+      <select id="siteSelect"></select>
+
+      <div class="actions">
+        <button id="btnStart">START</button>
+        <button id="btnPause" class="warn">PAUSE</button>
+        <button id="btnStop" class="danger">STOP</button>
+      </div>
+
+      <div class="card inner">
+        <div class="muted">Status</div>
+        <div id="statusLine" class="big">—</div>
+        <div class="muted">Heute</div>
+        <div id="todaySum">—</div>
+      </div>
+
+      <h2>Heute gebucht</h2>
+      <div id="entries"></div>
+    </section>
+
+    <div class="footer">
+      <a href="/admin">Admin</a>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
